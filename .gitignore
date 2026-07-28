@@ -1,0 +1,3 @@
+.aws/
+*.pem
+.openhands-aws/
